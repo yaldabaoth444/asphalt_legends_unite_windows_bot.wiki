@@ -1,5 +1,4 @@
-[HOME](Home)
-
+[Home](Home)
 ***
 
 * Drives a car as a normal touchdrive player

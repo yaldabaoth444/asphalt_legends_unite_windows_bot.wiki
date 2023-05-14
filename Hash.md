@@ -11,5 +11,5 @@ Example:
 `[Track]`  
 `e32b63b48384a16269ec797bcdecaa6eec2fa51722b7c70445e855dc66e26ebf = Auckland: STARTING GRID`  
 
-Caclculation schema:  
+Calculation schema:  
 ![image](https://github.com/yaldabaoth444/Asphalt9win/assets/25618671/16c96003-cccb-4714-b24d-eb95832f2edb)

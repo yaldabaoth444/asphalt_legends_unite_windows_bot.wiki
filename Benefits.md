@@ -1,3 +1,7 @@
+[HOME](Home)
+
+***
+
 * Drives a car as a normal touchdrive player
 * Helps to gain in-game currency (money, reputation, etc.)
 * Plays MP and daily events (like hunt)

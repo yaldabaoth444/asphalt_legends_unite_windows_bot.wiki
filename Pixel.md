@@ -1,6 +1,8 @@
 [`Home`](Home) 
 
-Pixel definition format  
+Are set in the configuration in section [Pixel]  
+
+Pixel definition format:  
 **name = x y color [treshold]**
 
 Example:  

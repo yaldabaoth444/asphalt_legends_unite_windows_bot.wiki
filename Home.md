@@ -1,0 +1,6 @@
+This bot project is designed to free up your time from endlessly repeating races, for a more productive and creative pastime
+* Benefits
+* How it works
+* Requirements
+* How to run
+* Configuring

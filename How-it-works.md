@@ -9,4 +9,4 @@ The bot navigates the game using three tools.
 3) [hash](Hash) - calculated hash of some area of the screen (used for identification of cars and tracks)  
 
 All settings are stored in configuration files with the extension .ini, which are divided into sections.  
-Some settings require periodic adjustments when game events change. You may also need to adjust some of the default settings due to differences in hardware and drivers
+Some settings require periodic adjustments when game events change. You may also need to adjust some of the default settings due to differences in hardware, drivers, game platforms, or operating system versions.

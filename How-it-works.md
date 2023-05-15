@@ -6,4 +6,7 @@ The bot can perform different tasks in sequence, each task a specified number of
 The bot navigates the game using three tools.
 1) [pixel](Pixel) - describes a point on the screen (sometimes only the coordinates are used)
 2) [image part](Image-part) - buttons, text describing some unique state
-3) [hash](Hash) - calculated hash of some area of the screen (used for identification of cars and tracks)
+3) [hash](Hash) - calculated hash of some area of the screen (used for identification of cars and tracks)  
+
+All settings are stored in configuration files with the extension .ini, which are divided into sections.  
+Some settings require periodic adjustments when game events change

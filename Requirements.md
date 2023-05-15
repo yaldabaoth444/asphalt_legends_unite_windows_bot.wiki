@@ -1,4 +1,4 @@
-1. Microsoft Windows 10 operating system
+1. Microsoft Windows 10 operating system (default configuration)
 2. Installed [Visual C++ 2013 Redistributable Package](https://support.microsoft.com/ru-ru/topic/update-for-visual-c-2013-redistributable-package-d8ccd6a5-4e26-c290-517b-8da6cfdf4f10) (both versions x86 & x64) and .NET 6.0 Runtime [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-6.0.9-windows-x64-installer) and [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-6.0.9-windows-x86-installer)
 3. Place the bot outside the "Program Files" or "Users" directories. For example "c:\v2023Qx"  
 ![image](https://github.com/yaldabaoth444/Asphalt9win/assets/25618671/23a2811f-3ed3-4f67-b95e-f0cf4e7551c2)

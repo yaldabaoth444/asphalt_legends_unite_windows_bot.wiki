@@ -5,7 +5,7 @@
 |-param         |-p | String parameter for a single task | 
 |-car           |-c | Cars preset for a single task like Hunt |
 |-nav           |   | Forced navigation setting |
-|-file          |-f | Path to the file with multiple task |
+|-file          |-f | Path to the script file |
 |-delay         |-d | Pre-start pause in seconds (default = 0) |
 |-windowName    |   | Target window name (default «Asphalt 9: Legends») |
 |-windowX       |-x | Set the window to the specified X coordinate (default = 0) |

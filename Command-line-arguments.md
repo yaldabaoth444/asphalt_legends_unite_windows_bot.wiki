@@ -12,3 +12,10 @@
 |-windowY       |-y | Set the window to the specified X coordinate (default = 0) |
 |-windowWidth   |-w | Set the specified window width (default = 1056) |
 |-windowHeight  |-h | Set the specified window height (default = 521) |
+
+Examples:  
+`.\bin\BCompiler2.exe -t MP1 -r 100`  
+_Run 100 races in the multiplayer World Series_  
+
+`.\bin\BCompiler2.exe -t DailyEvent -r 5 -param Hunt -car B4 -nav "The Caribbean: ISLET RACE"`  
+Drive 5 hunt races (daily event called Hunt) using the navigation with the name "The Caribbean: ISLET RACE" and Class B cars with an open 4 stars or higher

@@ -10,7 +10,7 @@ File naming rule for part of the image
 Where _options_ are the optional part that helps the bot to optimize the quality and speed of image recognition
 The options set 2 parameters.
 1) **TLR** - image part searching tolerance. Default value is 0.98 (_if the parameter is not set_)
-2) **LOC** or **AREA** - search area limitation. If the parameter is not set, the search is performed on the whole screen
+2) **LOC** or **AREA** - search area limitation. If the parameter is not set, the search is performed on the whole screen. Location variations: `B` - bottom, `T` - top, `L` - left, `R` - right. At least one direction is required. See the examples for understanding
 
 Examples:  
 **LOC_TL40** _40% of the top left of the screen_  

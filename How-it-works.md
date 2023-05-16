@@ -1,6 +1,7 @@
 [`Home`](Home)  
 
 The work of the bot is based on the execution of preprogrammed tasks, such as MP1, MP2, Hunt, Race, etc.  
+All bot tasks can be divided into game and service tasks.
 The bot can perform different tasks in sequence, each task a specified number of times. The bot is made as a console application. Operation parameters are set using the [command line arguments](Command-line-arguments).  
 
 The bot navigates the game using three tools.

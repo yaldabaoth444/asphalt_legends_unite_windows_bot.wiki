@@ -1,3 +1,5 @@
+[`Home`](Home)  
+
 🖼️ - **image** files in the Source directory  
 🗺️ - the name of the used **navigation**. Specified in the [Common] section of the configuration  
 🚗 - The name of the **preset** that limits the choice of cars. Specified in the [CarsPreset] section of the configuration  

@@ -1,3 +1,4 @@
+[`Home`](Home)  
 | **Argumnent**     | **Short**         | **Description**  |
 | ------------- |:-------------:|:-----|
 | -task         |-t | Single task name |

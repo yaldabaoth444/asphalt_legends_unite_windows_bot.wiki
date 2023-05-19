@@ -13,7 +13,7 @@
 | DailyEvents | Designed to perform any daily events | 🖼️ /Source/DailyEvents/`QWERTY`.png <br>🗺️ `Qwerty_nav`<br>🚗 `Qwerty_cars`<br>🚩 `-r` number of repetitions<br>🚩 `-p` your event name | -t DailyEvents -r 6 -p Qwerty | DailyEvents 6 param:Qwerty |
 | Race | Launches the race<br>from the car lobby | 🚩 `-nav` navigation name | -t Race -nav "Himalayas: SNOW VAULT" |  |
 | Career | Run a race in the career<br>_For example: chapter 1, season Qwerty, race 2_ | 🖼️ /Source/Career/`QWERTY`.png <br>🗺️ `1_Qwerty_2_nav`<br>🚗 `1_Qwerty_2_cars`<br>🚩 `-r` number of repetitions<br>🚩 `-p` complex career name | -t Career -r 6 -p 1_Qwerty_2 | Career 6 param:1_Qwerty_2 |
-| Sleep | Sleeping for N minutes | 🚩 `-r` number of minutes sleep | -t Sleep -r N | Sleep N |
+| Sleep | Sleeping for N minutes | 🚩 `-r` number of minutes sleep | -t Sleep -r 45 | Sleep 45 |
 | Start | Start game app |  | -t Start | Start |
 | Kill | Close game app |  | -t Kill | Kill |
 | Exit | Close bot app |  |  -t Exit | Exit |

@@ -10,6 +10,8 @@
 | MP2  | Run multiplayer 2 (limited & trial series) | `-r` number of repetitions | -t MP2 -r 100 | MP2 100 |
 | MP1Downgrade | Perform a downgrade for MP1<br>(world series) | 🚗 `world.downgrade`<br>🚩 `-r` number of repetitions<br>🚩 `-p` downgrade to a specified league | -t MP1Downgrade -r 33 -p gold | MP1Downgrade 33 param:gold |
 | MP2Downgrade | Perform a downgrade for MP2<br>(limited & trial series) | 🚗 `limited.downgrade`<br>🚗 `trial.downgrade`<br>🚩 `-r` number of repetitions<br>🚩 `-p` downgrade to a specified league | -t MP2Downgrade -r 33 -p rookie | MP2Downgrade 33 param:rookie |
+| MP1Refuel | Refills the specified auto for MP1<br>(world series) | 🚗 `world.refuel`<br>🚩 `-r` number of ads viewed to refill | -t MP1Refuel -r 12 | MP1Refuel 12 |
+| MP2Refuel | Refills the specified auto for MP2<br>(limited & trial series) | 🚗 `limited.refuel`<br>🚗 `trial.refuel`<br>🚩 `-r` number of ads viewed to refill | -t MP2Refuel -r 12 | MP2Refuel 12 |
 | DailyEvents | Designed to perform any daily events | 🖼️ /Source/DailyEvents/`QWERTY`.png <br>🗺️ `Qwerty_nav`<br>🚗 `Qwerty_cars`<br>🚩 `-r` number of repetitions<br>🚩 `-p` your event name | -t DailyEvents -r 6 -p Qwerty | DailyEvents 6 param:Qwerty |
 | Race | Launches the race<br>from the car lobby | 🚩 `-nav` navigation name | -t Race -nav "Himalayas: SNOW VAULT" |  |
 | Career | Run a race in the career<br>_For example: chapter 1, season Qwerty, race 2_ | 🖼️ /Source/Career/`QWERTY`.png <br>🗺️ `1_Qwerty_2_nav`<br>🚗 `1_Qwerty_2_cars`<br>🚩 `-r` number of repetitions<br>🚩 `-p` complex career name | -t Career -r 6 -p 1_Qwerty_2 | Career 6 param:1_Qwerty_2 |

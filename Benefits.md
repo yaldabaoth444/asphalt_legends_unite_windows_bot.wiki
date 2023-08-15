@@ -1,6 +1,6 @@
 [`Home`](Home)
 * Drives a car as a normal touchdrive player
-* Helps to gain in-game currency (money, reputation, etc.)
+* Helps to gain in-game currency (credits, tokens, reputation, etc.)
 * Plays MP and daily events (like hunt)
 * Watching ads to triple credits, to free ads pack, to refilling gas and tickets
 * Highly customizable to your needs

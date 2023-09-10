@@ -15,6 +15,7 @@
 | DailyEvents | Designed to perform any daily events | 🖼️ /Source/DailyEvents/`QWERTY`.png <br>🗺️ `Qwerty_nav`<br>🚗 `Qwerty_cars`<br>🚩 `-r` number of repetitions<br>🚩 `-p` your event name | -t DailyEvents -r 6 -p Qwerty | DailyEvents 6 param:Qwerty |
 | Race | Launches the race<br>from the car lobby | 🚩 `-nav` navigation name | -t Race -nav "Himalayas: SNOW VAULT" |  |
 | Career | Run a race in the career<br>_For example: chapter 1, season Qwerty, race 2_ | 🖼️ /Source/Career/`QWERTY`.png <br>🗺️ `1_Qwerty_2_nav`<br>🚗 `1_Qwerty_2_cars`<br>🚩 `-r` number of repetitions<br>🚩 `-p` complex career name | -t Career -r 6 -p 1_Qwerty_2 | Career 6 param:1_Qwerty_2 |
+| AdWatcher | view ads | 🚩 `-r` number of repetitions (use 1)<br>🚩 `-p` where to watch ads<br>    • **not specified** - _watches ads from the current game screen (can be used for refueling cars)_<br>    • **ads** - _free ads pack_<br>    • **tickets** - _refill tickets_<br>    • **freerefill** - _instantly replenish tickets using the bonus pass features_ | -t AdWatcher -r 1 -p ads | AdWatcher 1 param:ads |
 | Sleep | Sleeping for N minutes | 🚩 `-r` number of minutes sleep | -t Sleep -r 45 | Sleep 45 |
 | Start | Start game app |  | -t Start | Start |
 | Kill | Close game app |  | -t Kill | Kill |

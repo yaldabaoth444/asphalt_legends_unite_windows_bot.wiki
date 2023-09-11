@@ -20,5 +20,5 @@
 | Start | Start game app |  | -t Start | Start |
 | Kill | Close game app |  | -t Kill | Kill |
 | Exit | Close bot app |  |  -t Exit | Exit |
-| Screenshot | Saves the current image of the game the bot is working with | 🚩 `-p` pause before next screenshot in ms, if no parameter is set, takes one screenshot | -t Screenshot -p 500 | *unavailable* |
+| Screenshot | Saves the current image of the game the bot is working with | 🚩 `-p` pause before next screenshot in ms. If no parameter is set, takes one screenshot | -t Screenshot -p 500 | *unavailable* |
 |  |  |  |  |  |

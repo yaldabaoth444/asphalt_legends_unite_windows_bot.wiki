@@ -4,7 +4,7 @@
 🗺️ - the name of the used **navigation**. Specified in the [Common] section of the configuration  
 🚗 - The name of the **preset** that limits the choice of cars. Specified in the [CarsPreset] section of the configuration  
 🚩 - parameter  
-| Name | Description | options | cmd example | script example |
+| Name | Description | Options | Cmd example | Script example |
 | -----|:------------|:-------|:------------|:---------------|
 | MP1  | Run multiplayer 1 (world series) | 🚩 `-r` number of repetitions<br>🚩 `-b` loop interruption on errors. 0 or 1 (default) | -t MP1 -r 100 | MP1 100 |
 | MP2  | Run multiplayer 2 (limited & trial series) | 🚩 `-r` number of repetitions<br>🚩 `-b` loop interruption on errors. 0 or 1 (default) | -t MP2 -r 100 | MP2 100 |
@@ -20,4 +20,5 @@
 | Start | Start game app |  | -t Start | Start |
 | Kill | Close game app |  | -t Kill | Kill |
 | Exit | Close bot app |  |  -t Exit | Exit |
+| Screenshot | Saves the current image of the game the bot is working with | 🚩 `-p` pause before next screenshot in ms, if no parameter is set, takes one screenshot | -t Screenshot -p 500 | *unavailable* |
 |  |  |  |  |  |

@@ -4,7 +4,7 @@
 | -task         |-t | Single task name |
 |-repeat        |-r | Number of repetitions of a single task |
 |-param         |-p | String parameter for a single task | 
-|-car           |-c | Cars preset for a single task like Hunt |
+|-cars          |-c | Cars preset for a single task like Hunt |
 |-nav           |   | Forced navigation setting |
 |-file          |-f | Path to the script file |
 |-delay         |-d | Pre-start pause in seconds (default = 0) |
